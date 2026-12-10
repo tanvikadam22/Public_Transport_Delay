@@ -1,7 +1,7 @@
 # Public_Transport_Delay
 Public Transport Delay Analysis using SQL and MySQL. Performed EDA and analyzed transport delays, routes, stations, and weather conditions. Used SQL queries to answer business questions and identify meaningful insights.
 
-his SQL file is a data-exploration and business-analysis script for a dataset named public_transport_delays. It is designed to profile delay patterns in public transport and answer common questions about trip volume, delay severity, and stations/routes.
+This SQL file is a data-exploration and business-analysis script for a dataset named public_transport_delays. It is designed to profile delay patterns in public transport and answer common questions about trip volume, delay severity, and stations/routes.
 
 What it does:
 
